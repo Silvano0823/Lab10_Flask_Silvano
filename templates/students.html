@@ -1,0 +1,61 @@
+
+{% extends "base.html" %}
+{% block title %}Students - TUP Flask App{% endblock %}
+
+{% block content %}
+<section>
+    <h2>Student Records</h2>
+
+    <h3>Add New Student</h3>
+
+    <form method="POST">
+        {{ form.hidden_tag() }}
+
+        <p>
+            {{ form.name.label }}<br>
+            {{ form.name() }}
+        </p>
+
+        <p>
+            {{ form.course.label }}<br>
+            {{ form.course() }}
+        </p>
+
+        <p>
+            {{ form.year_level.label }}<br>
+            {{ form.year_level() }}
+        </p>
+
+        {{ form.submit() }}
+    </form>
+
+   <h3>Registered Students</h3>
+<p>Total Students: {{ students|length }}</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>Year Level</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for student in students %}
+            <tr>
+                <td>{{ student.id }}</td>
+                <td><strong>{{ student.name }}</strong></td>
+                <td>{{ student.course }}</td>
+                <td>{{ student.year_level }}</td>
+            </tr>
+            {% else %}
+            <tr>
+                <td colspan="4">No student records yet.</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</section>
+{% endblock %}

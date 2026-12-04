@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #8b0000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+main {
+    padding: 20px;
+    min-height: 300px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+input,
+button {
+    padding: 8px;
+    margin: 5px 0;
+}
+
+button {
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #8b0000;
+    color: white;
+}
+/* Add Hover Effect to Nav Links */
+nav a:hover {
+    text-decoration: underline;
+    color: #0095ff;
+}
+/* Add Spacing Between Form Elements */
+form div {
+    margin-bottom: 10px;
+}
+/* Add Spacing Between Form Paragraphs */
+form p {
+    margin-bottom: 10px;
+}

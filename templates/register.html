@@ -1,0 +1,33 @@
+
+{% extends "base.html" %}
+{% block title %}Register - TUP Flask App{% endblock %}
+
+{% block content %}
+<section>
+    <h2>Create an Account</h2>
+
+   <form method="POST">
+        {{ form.hidden_tag() }}
+
+        <p>
+            {{ form.username.label }}<br>
+            {{ form.username(class="form-control", placeholder="Enter username") }}
+        </p>
+
+        <p>
+            {{ form.email.label }}<br>
+          {{ form.email(value="student@tup.edu.ph", class_="form-control input-field", placeholder="Enter email") }}
+                    <small style="color: rgb(237, 1, 217);">{{ form.email.description }}</small>
+        </p>
+
+        <p>
+            {{ form.password.label }}<br>
+            {{ form.password(class="form-control", placeholder="Enter password") }}
+        </p>
+
+        {{ form.submit(class="btn btn-success") }}
+    </form>
+
+    <p>Already have an account? <a href="{{ url_for('login') }}">Login here.</a></p>
+</section>
+{% endblock %}
